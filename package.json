@@ -1,0 +1,17 @@
+{
+  "name": "assignment14-ts-notes-system",
+  "version": "1.0.0",
+  "description": "Assignment 14 - TypeScript OOP: Simple Notes Management System with UML class diagram",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/index.js",
+    "test": "tsc && node --test dist/tests/user.test.js dist/tests/admin.test.js dist/tests/note.test.js dist/tests/notebook.test.js dist/tests/storage.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.5"
+  }
+}
